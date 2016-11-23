@@ -17,3 +17,6 @@ For simulating particle transport and material interaction in the [RDK II experi
   * Utilized for file input and output.
 
 For more information please see the [wiki](https://github.com/mjbales/mrkgeant/wiki).
+
+## Simulation workflow
+![](http://imgur.com/opunyNu)
