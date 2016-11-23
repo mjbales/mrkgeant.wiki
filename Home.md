@@ -19,4 +19,4 @@ For simulating particle transport and material interaction in the [RDK II experi
 For more information please see the [wiki](https://github.com/mjbales/mrkgeant/wiki).
 
 ## Simulation workflow
-![](http://imgur.com/opunyNu)
+![](http://i.imgur.com/opunyNu.png)
