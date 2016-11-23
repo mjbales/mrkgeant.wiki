@@ -16,6 +16,16 @@ For simulating particle transport and material interaction in the [RDK II experi
   * Tested with version [5.34.36](https://root.cern.ch/content/release-53436).
   * Utilized for file input and output.
 
+## Operation Instructions
+To run a simulation in interactive mode simply run:
+    mrkgeant
+To run a simulation based on a macro file:
+    mrkgeant <ASCII txt file>
+Example macro files can be found in the macros directory of this repository.  In addition to standard Geant4 macro commands, MRK specific commands are defined within the various "Messenger" classes.
+
+The simulation uses either generator settings or a fixed neutron decay event ROOT file.  The results of a simulation is a ROOT file which typically contains a single ROOT tree.  The tree is an event by event representation of the detection by the SBD, BGO, and bAPD detectors.
+    
+
 ## Geometry
 Simple diagram cross section of the RDK II
 ![](http://i.imgur.com/5OvWvCl.png)
