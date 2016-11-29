@@ -1,11 +1,25 @@
 # mrkgeant 
 ("Matt/Michigan" Runge Kutta with Geant4)
 
-Simulation for RDK II experiment
+Simulation for RDK II experiment.
 
 
-## Purpose
-For simulating particle transport and material interaction in the [RDK II experiment](https://arxiv.org/abs/1603.00243).
+## Summary
+For simulating particle transport and material interaction in the [RDK II experiment](https://arxiv.org/abs/1603.00243) which measured radiative neutron decay.  The simulation focuses on the RDK II apparatus and simulates electrons, protons, and photons from neutron decay or calibration isotopes.  The results of a simulation is a ROOT file which typically contains a single ROOT tree.  The tree is an event by event representation of the detection by the surface barrier detector (SBD), bismuth germanium oxide (BGO) detectors, and bare avalanche photo-diode (bAPD) detectors.
+
+## Features
+* Models for complete RDK II geometries, calibration geometries, and simplified test geometries.
+* Various integrators such as Fourth Order Runge Kutta to precess charge particles in electromagnetic fields.
+* Variable geometry settings can be adjusted dynamically such as thicknesses of various SBD layers.
+* Interpolated (linear or cubic) fields in txt and ROOT formats for:
+    * Magnetic solenoid field
+    * Electrostatic mirror field
+    * Electric bias on SBD
+* Neutron event generation using von Neuman rejection (rejection sampling) and JTW/Gapanov equations for non-radiative (3 body) and radiative (4 body) decays.
+* Model for bAPD energy response to photons
+* Model for positional BGO energy response to photons
+* All standard physical modes and settings available to Geant4
+
 
 ## Dependencies
 1. [Geant4](http://geant4.web.cern.ch/geant4/)
@@ -18,12 +32,14 @@ For simulating particle transport and material interaction in the [RDK II experi
 
 ## Operation Instructions
 To run a simulation in interactive mode simply run:
-    mrkgeant
-To run a simulation based on a macro file:
-    mrkgeant <ASCII txt file>
-Example macro files can be found in the macros directory of this repository.  In addition to standard Geant4 macro commands, MRK specific commands are defined within the various "Messenger" classes.
 
-The simulation uses either generator settings or a fixed neutron decay event ROOT file.  The results of a simulation is a ROOT file which typically contains a single ROOT tree.  The tree is an event by event representation of the detection by the SBD, BGO, and bAPD detectors.
+    mrkgeant
+
+To run a simulation based on a macro file:
+
+    mrkgeant <ASCII txt file>
+
+Example macro files can be found in the macros directory of this repository.  In addition to standard Geant4 macro commands, MRK specific commands are defined within the various "Messenger" classes.
     
 
 ## Geometry
@@ -34,6 +50,7 @@ Blown-up surface barrier detector (SBD)
 ![](http://i.imgur.com/7ema9HC.png)
 
 ## Simulation workflow
+This diagram shows the typical process of using mrkgeant to investigate questions in the RDK 2 experiment.
 ![](http://i.imgur.com/opunyNu.png)
 
 ## Analysis code
