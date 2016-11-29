@@ -46,6 +46,9 @@ Example macro files can be found in the macros directory of this repository.  In
 Simple diagram cross section of the RDK II
 ![](http://i.imgur.com/5OvWvCl.png)
 
+Example neutron decay event with electron, proton, and photon tracks.
+![](http://i.imgur.com/aeJ29RA.png)
+
 Blown-up surface barrier detector (SBD)
 ![](http://i.imgur.com/7ema9HC.png)
 
